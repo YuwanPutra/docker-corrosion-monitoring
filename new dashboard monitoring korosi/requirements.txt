@@ -1,0 +1,8 @@
+flask
+tensorflow-cpu
+numpy
+pillow
+cloudinary
+supabase
+python-dotenv
+gunicorn
